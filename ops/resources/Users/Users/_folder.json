@@ -1,0 +1,10 @@
+{
+  "kind": "Folder",
+  "apiVersion": "folder.grafana.app/v1",
+  "metadata": {
+    "name": "eg5x76jsrmbr4c"
+  },
+  "spec": {
+    "title": "Users"
+  }
+}
