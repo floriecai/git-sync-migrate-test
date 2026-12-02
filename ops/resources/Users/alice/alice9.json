@@ -2,7 +2,7 @@
   "apiVersion": "dashboard.grafana.app/v2",
   "kind": "Dashboard",
   "metadata": {
-    "name": "ddg63kv66d3x8gc"
+    "name": "dag63kz2qren7kf"
   },
   "spec": {
     "annotations": [
@@ -127,7 +127,7 @@
       "timezone": "browser",
       "to": "now"
     },
-    "title": "alice-9",
+    "title": "alice-9 Copy",
     "variables": []
   }
 }
