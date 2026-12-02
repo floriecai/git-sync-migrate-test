@@ -2,7 +2,7 @@
   "apiVersion": "dashboard.grafana.app/v2",
   "kind": "Dashboard",
   "metadata": {
-    "name": "dcg632skjspla8a"
+    "name": "dbg63e0a1bdm2ob"
   },
   "spec": {
     "annotations": [
@@ -131,7 +131,7 @@
                 }
               }
             },
-            "version": "10.2.0"
+            "version": "13.4.0-44730370174"
           }
         }
       }
