@@ -1,0 +1,10 @@
+{
+  "kind": "Folder",
+  "apiVersion": "folder.grafana.app/v1",
+  "metadata": {
+    "name": "cg7k9p99287wga"
+  },
+  "spec": {
+    "title": "april"
+  }
+}
